@@ -1,3 +1,3 @@
-Welcome to the Onenote wiki!
+# Welcome to the Onenote Wiki!
 
-Unfortunately, I do not have resources to implement Offline Notebooks.
+If you wish new features, you are open to add on. Right now, unfortunately, I do not have resources to implement any open source features.
